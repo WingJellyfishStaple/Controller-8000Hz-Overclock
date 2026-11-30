@@ -28,4 +28,4 @@ Lower input latency means your inputs are registered by the PC significantly fas
 Ready to eliminate input lag and experience ultra-fast response times? 
 
 👉 **[Download the latest version from Releases](../../releases)**
-                   
+                    
